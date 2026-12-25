@@ -9,7 +9,15 @@ body{margin:0;background:#0d1117;color:#f0f6fc;font:16px/1.5 -apple-system,Blink
 main{max-width:790px;margin:0 auto;padding:24px}
 h1{font-size:2em;margin:0 0 16px;padding-bottom:.3em;border-bottom:1px solid #30363d}
 a{color:#4493f8}
+.pelican{position:fixed;right:4vw;bottom:4vh;width:min(520px,80vw);fill:none;stroke:#f0f6fc;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.14;z-index:-1;pointer-events:none}
 </style>
 </head>
-<body><main>{{ content }}</main></body>
+<body><svg class="pelican" viewBox="0 0 240 200" aria-hidden="true">
+<circle cx="60" cy="155" r="34"/><circle cx="180" cy="155" r="34"/>
+<path d="M60 155L100 115H155L118 155ZM100 115L118 155M180 155L155 115L150 98H166M90 110H110"/>
+<path d="M70 92C78 68 112 64 136 78C142 66 134 52 140 38C146 22 170 24 170 40C170 50 156 52 154 62C152 72 162 86 148 98C132 112 96 112 70 92Z"/>
+<path d="M169 36L226 58L166 48M168 49C180 72 208 70 226 58M90 84C104 98 124 96 134 86M108 107L118 155M118 107L132 148"/>
+<circle cx="157" cy="37" r="2"/>
+</svg>
+<main>{{ content }}</main></body>
 </html>
